@@ -6,11 +6,11 @@ description: "AIに任せて自分用の株管理サイト「stock note」を作
 categories: [blog]
 tags: []
 image: /images/2026/stock-note-retrospective/cover.webp
-imageAlt: "AIロボットと、収納箱にしまわれた株管理画面、ノートのイラスト"
+imageAlt: "株価チャートを映した閉じかけのPCと、机に開かれたノートの水彩画"
 draft: false
 ---
 
-![AIロボットと、収納箱にしまわれた株管理画面、ノートのイラスト](/images/2026/stock-note-retrospective/cover.webp)
+![株価チャートを映した閉じかけのPCと、机に開かれたノートの水彩画](/images/2026/stock-note-retrospective/cover.webp)
 
 AIのコーディング力が素晴らしく、自分向けに株管理サイト「stock note」を作ってみた。証券会社のサイトでも株価のチャートは見られるが、あとちょっと自分好みにカスタマイズしたくて、自作してみることにした。
 
