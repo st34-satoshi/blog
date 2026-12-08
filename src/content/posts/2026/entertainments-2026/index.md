@@ -2,8 +2,8 @@
 title: "2026年エンタメ一覧"
 slug: "entertainments-2026"
 publishedAt: "2026-01-23T10:32:54Z"
-updatedAt: "2026-10-26T13:01:08Z"
-description: "2026年に見たり読んだりしたエンタメ。10月 BOSS (Netflix) ナルト (Netflix) ダウンタイム (Netflix) ラヴ上等シーズン2 (Netflix)9月 ガス人間 (Netflix) SとX (Netflix)..."
+updatedAt: "2026-12-08T09:22:03Z"
+description: "2026年に見たり読んだりしたエンタメ。12月 ポリティカルパン (Netflix)。10月 BOSS (Netflix) ナルト (Netflix) ダウンタイム (Netflix) ラヴ上等シーズン2 (Netflix)9月 ガス人間 (Netflix) SとX (Netflix)..."
 categoryIds: [3]
 tagIds: [113]
 format: "html"
