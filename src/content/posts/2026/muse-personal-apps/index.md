@@ -5,12 +5,12 @@ publishedAt: 2026-12-11T11:00:00+09:00
 description: "Museで筋トレ記録アプリとチェスのオープニングクイズアプリを作ってみた。誰でも自分好みのアプリを作れる時代になったと実感した。"
 categories: [blog]
 tags: []
-image: /images/2026/muse-personal-apps/cover.webp
-imageAlt: "夜の机でスマートフォンを見る人と、ダンベル、チェスのナイトを描いた水彩イラスト"
+image: /images/2026/muse-personal-apps/personal-apps.webp
+imageAlt: "手のひらのスマートフォンから筋トレとチェスのアプリアイコンが浮かぶ水彩イラスト"
 draft: false
 ---
 
-![夜の机でスマートフォンを見る人と、ダンベル、チェスのナイトを描いた水彩イラスト](/images/2026/muse-personal-apps/cover.webp)
+![手のひらのスマートフォンから筋トレとチェスのアプリアイコンが浮かぶ水彩イラスト](/images/2026/muse-personal-apps/personal-apps.webp)
 
 一昨日（12月9日）の夜、Museアプリをインストールしてみた。アプリが簡単に作れてびっくりした。
 
