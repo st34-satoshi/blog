@@ -2,8 +2,8 @@
 title: "2026年エンタメ一覧"
 slug: "entertainments-2026"
 publishedAt: "2026-01-23T10:32:54Z"
-updatedAt: "2026-12-11T10:49:59+09:00"
-description: "2026年に見たり読んだりしたエンタメ。12月 ハニートラップ (Netflix) ポリティカルパン (Netflix)。10月 BOSS (Netflix) ナルト (Netflix) ダウンタイム (Netflix) ラヴ上等シーズン2 (Netflix)9月 ガス人間 (Netflix) SとX (Netflix)..."
+updatedAt: "2027-01-01T12:35:02+09:00"
+description: "2026年に見たり読んだりしたエンタメ。12月 5 - 嵐という時間 - (AmazonPrime) どうする家康 (Netflix) 虎に翼 (Netflix) ハニートラップ (Netflix) ポリティカルパン (Netflix)。10月 BOSS (Netflix) ナルト (Netflix)..."
 categoryIds: [3]
 tagIds: [113]
 format: "html"
